@@ -3,7 +3,7 @@ var m=document.getElementById('menu'),l=document.getElementById('links');
 m.addEventListener('click',function(){var o=l.classList.toggle('open');m.setAttribute('aria-expanded',o)});
 l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');m.setAttribute('aria-expanded','false')}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){l.classList.remove('open');m.setAttribute('aria-expanded','false')}});
-var ph=document.querySelector('.photo');if(ph){var im=new Image();im.alt='Mirza Rabiul Hasan';im.onload=function(){ph.textContent='';ph.style.backgroundImage='none';ph.style.padding='0';ph.appendChild(im)};im.src='assets/images/profile.jpg'}
+var ph=document.querySelector('.photo');if(ph){var im=new Image();im.alt='Mirza Rabiul Hasan';im.onload=function(){ph.textContent='';ph.style.backgroundImage='none';ph.style.padding='0';ph.appendChild(im)};var ex=['jpeg','jpg','png','webp'],xi=0;im.onerror=function(){if(++xi<ex.length)im.src='assets/images/profile.'+ex[xi]};im.src='assets/images/profile.'+ex[0]}
 document.getElementById('yr').textContent=new Date().getFullYear();
 if(!('IntersectionObserver' in window)){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
