@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mirza123115.github.io/sitemap.xml
+Sitemap: https://mirza-rabiul.github.io/sitemap.xml
