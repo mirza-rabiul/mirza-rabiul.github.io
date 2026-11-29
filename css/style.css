@@ -122,4 +122,3 @@ section[id]:not(#home):after{-webkit-text-stroke:1px color-mix(in srgb,var(--ac)
 #research .grid .card h3{color:var(--c)}
 #projects .card a,#projects summary{color:var(--c)}
 .art{background-image:radial-gradient(circle at 50% 120%,color-mix(in srgb,var(--c) 30%,transparent),transparent 70%),linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,#0a1628),#0a1628 75%)}
-.hero h1 .full-grad{background:linear-gradient(90deg,#00f5d4 0%,#38bdf8 48%,#d946ef 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;display:inline-block}
