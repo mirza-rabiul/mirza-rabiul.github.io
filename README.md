@@ -18,3 +18,15 @@ Search for orange `ph` spans in index.html: those are placeholders to replace.
 - Dates for each experience/education entry; M.Sc. thesis topic and supervisor
 - Honest skill levels; repo links and write-ups for projects without a repository
 - Publications (only real ones), your own About paragraph
+
+## Important Doc
+1. All lab manual
+https://drive.google.com/drive/folders/1jOqRCO6sW0fQBOpKhh9vTNnbdkkTOMAe
+
+2. All Book 
+https://drive.google.com/drive/folders/1XP3vwgVslIP7dCjufa24Jk4AXojWPphj
+
+3. Quick External presentation:
+https://drive.google.com/drive/folders/1rf6BxmH6I32sYyKrvTaOdzJmbokAlsrb
+
+
